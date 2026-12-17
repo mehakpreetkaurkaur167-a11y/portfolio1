@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Gurpreet Kaur — motivated student currently pursuing ITI.">
+  <title>Gurpreet Kaur | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home">Gurpreet<span>.</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">WELCOME TO MY PORTFOLIO</p>
+        <h1>Hi, I'm <span>Gurpreet Kaur</span></h1>
+        <h2>A motivated student &amp; lifelong learner</h2>
+        <p class="intro">I am a hardworking and motivated student seeking an opportunity to start my career, learn new skills and contribute to an organization.</p>
+        <a class="primary-btn" href="#about">Explore My Portfolio <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="hero-visual">
+        <div class="photo-frame"><img src="assets/gurpreet-photo.jpeg" alt="Gurpreet Kaur" class="profile-photo"></div>
+        <div class="floating-note"><span class="note-dot"></span> Ready to learn &amp; grow</div>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="section-heading">
+        <p class="eyebrow">GET TO KNOW ME</p>
+        <h2>About <span>Me</span></h2>
+      </div>
+      <div class="about-card">
+        <p>I am Gurpreet Kaur, an Indian student currently pursuing ITI. I enjoy learning new things and developing my abilities. I value teamwork, communication, responsibility and good time management. I am looking forward to an opportunity where I can learn, work sincerely and contribute to the organization.</p>
+        <div class="personal-grid">
+          <div><small>NAME</small><strong>Gurpreet Kaur</strong></div>
+          <div><small>NATIONALITY</small><strong>Indian</strong></div>
+          <div><small>LANGUAGES</small><strong>Punjabi, Hindi, English</strong></div>
+          <div><small>CURRENT STATUS</small><strong>ITI — Currently Pursuing</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="education">
+      <div class="section-heading">
+        <p class="eyebrow">MY LEARNING JOURNEY</p>
+        <h2>Educational <span>Qualifications</span></h2>
+      </div>
+      <div class="education-list">
+        <article class="education-item"><div class="edu-number">01</div><div><h3>10th Standard</h3><p>Completed</p></div><span class="status">Completed</span></article>
+        <article class="education-item"><div class="edu-number">02</div><div><h3>12th Standard</h3><p>Completed</p></div><span class="status">Completed</span></article>
+        <article class="education-item"><div class="edu-number">03</div><div><h3>ITI</h3><p>Currently pursuing</p></div><span class="status ongoing">In progress</span></article>
+      </div>
+    </section>
+
+    <section class="section skills-section" id="skills">
+      <div class="section-heading">
+        <p class="eyebrow">WHAT I BRING</p>
+        <h2>Key <span>Skills</span></h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-card"><span>01</span><h3>Basic Computer Knowledge</h3><p>Comfortable with basic computer operations and learning digital tools.</p></div>
+        <div class="skill-card"><span>02</span><h3>Communication</h3><p>Able to communicate and share ideas with others.</p></div>
+        <div class="skill-card"><span>03</span><h3>Teamwork</h3><p>Enjoy working together and supporting team goals.</p></div>
+        <div class="skill-card"><span>04</span><h3>Time Management</h3><p>Value planning tasks and using time responsibly.</p></div>
+        <div class="skill-card"><span>05</span><h3>Hardworking &amp; Responsible</h3><p>Approach responsibilities with sincerity and dedication.</p></div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="contact-card">
+        <p class="eyebrow">LET'S CONNECT</p>
+        <h2>Ready for the <span>next opportunity?</span></h2>
+        <p>I am eager to learn, grow and contribute. I look forward to connecting with you.</p>
+        <p class="location">Based in Kotkapura, India</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Gurpreet Kaur. All rights reserved.</p>
+    <p>Made with care.</p>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
